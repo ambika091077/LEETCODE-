@@ -7,11 +7,13 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ambika091077/LEETCODE/tree/master/0001-two-sum) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/ambika091077/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ambika091077/LEETCODE/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/ambika091077/LEETCODE/tree/master/0013-roman-to-integer) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/ambika091077/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -28,4 +30,8 @@ This repository includes clean, well-documented implementations in one or more p
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ambika091077/LEETCODE/tree/master/0021-merge-two-sorted-lists) |
+## Sorting
+|  |
+| ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/ambika091077/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 <!---LeetCode Topics End-->
